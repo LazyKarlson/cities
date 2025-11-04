@@ -1,0 +1,11 @@
+{
+  "install": {
+    "module_id": "cities",
+    "module_name": "Cities",
+    "module_system": "N",
+    "module_public": "N",
+    "version": "1.0.0",
+    "isset_home_page": "Y"
+  }
+}
+
